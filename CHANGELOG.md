@@ -11,6 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - NOTICE file listing third-party licences (LVGL MIT, Qt LGPLv3).
 - This changelog.
 
+## [0.1.1] - 2026-12-°9
+- Fixed : NOTICE
+
 ## [0.1.0] - 2026-11-24
 
 ### Added
