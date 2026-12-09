@@ -11,8 +11,7 @@ remains under its own licence.
 LVGL 9.2.2  -- MIT License
 https://github.com/lvgl/lvgl
 Cloned separately at build time (see README). Its licence text comes with
-the LVGL sources. [Rémy : vérifier la ligne de copyright dans le fichier
-LICENCE.txt de LVGL 9.2.2 et la recopier ici telle quelle.]
+the LVGL sources.
 
 --------------------------------------------------------------------
 Qt 6.8.3 (Qt Quick and the Qt modules used by the QML part)
